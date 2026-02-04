@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Football Quiz - Shaaf Sheikh</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-futbol"></i> Football Quiz Challenge</h1>
+            <p>Test your football knowledge with these questions</p>
+        </header>
+        
+        <main class="quiz-container">
+            <div class="score-header">
+                <div class="score">Score: <span id="score-value">0</span></div>
+                <div class="question-number">Question: <span id="question-counter">1</span>/<span id="total-questions">5</span></div>
+            </div>
+            
+            <div id="question-section" class="question-container">
+                
+            </div>
+            
+            <div class="btn-container">
+                <button id="next-btn">Next Question</button>
+            </div>
+            
+            <div id="result-section" class="result-container">
+                <h2>Quiz Completed!</h2>
+                <div class="final-score" id="final-score">0/5</div>
+                <p class="message" id="result-message"></p>
+                <button id="restart-btn">Restart Quiz</button>
+            </div>
+        </main>
+    </div>
+    
+    <footer>
+        <div class="footer-content">
+            <p>Football Quiz App created by <strong>Shaaf Sheikh</strong></p>
+            <p>Test your football knowledge with this interactive quiz</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.linkedin.com/in/shaaf-sheikh/"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/shaaf1"><i class="fab fa-github"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
